@@ -143,3 +143,11 @@ int main()
 6 10
 ```
 Fungsi **ubahNilai** tidak dapat mengubah nilai dari **num1** dan **num2** dikarenakan variabel ini tidak berada di lingkungan fungsi **ubaNilai**. Hal ini memang dapat dilakukan alternatif dengan menjadikan **num1 ** dan **num2** menjadi variabel global, namun hal ini sangat tidak dianjurkan dilakukan pada program yang memiliki banyak fungsi, karena nilai variabel ini akan mudah berubah sebab setip fungsi bisa mengaksesnya. Dari sini dapat dilihat bahwa pointer sangat berguna dalam pemrograman
+
+## Latihan Soal
+Setelah ini kita bisa membuat beberapa fungsi sederhana seperti :
+1. Program Swap nilai
+2. Program membalikkan nilai array
+3. Program mengurutkan nilai array uang bertipe integer dari yang terkecil ke yang terbesar
+4. Program mengurutkan nilai array uang bertipe integer dari yang terbesar ke yang terkecil
+
