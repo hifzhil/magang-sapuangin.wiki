@@ -146,8 +146,8 @@ Fungsi **ubahNilai** tidak dapat mengubah nilai dari **num1** dan **num2** dikar
 
 ## Latihan Soal
 Setelah ini kita bisa membuat beberapa fungsi sederhana seperti :
-1. Program Swap nilai
+1. Program swap nilai
 2. Program membalikkan nilai array
 3. Program mengurutkan nilai array uang bertipe integer dari yang terkecil ke yang terbesar
 4. Program mengurutkan nilai array uang bertipe integer dari yang terbesar ke yang terkecil
-
+Apabila stuck mapir saja ke https://github.com/hifzhil/magang-iris.git
