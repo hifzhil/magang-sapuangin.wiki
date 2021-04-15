@@ -1,0 +1,1 @@
+Belajar pemrograman itu asik
