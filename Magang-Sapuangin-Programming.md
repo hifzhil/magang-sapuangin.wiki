@@ -151,4 +151,3 @@ Setelah ini kita bisa membuat beberapa fungsi sederhana seperti :
 3. Program mengurutkan nilai array uang bertipe integer dari yang terkecil ke yang terbesar
 4. Program mengurutkan nilai array uang bertipe integer dari yang terbesar ke yang terkecil
 
-Apabila stuck mapir saja ke https://github.com/hifzhil/magang-iris.git
