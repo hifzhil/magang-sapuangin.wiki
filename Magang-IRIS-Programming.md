@@ -1,4 +1,4 @@
-Selamat datang di magang-iris wiki!
+Selamat datang di magang-sapuangin wiki!
 # Pointer dalam C++
 ## Apa itu pointer?
 Dalam pemrograman, setiap variabel, fungsi, struct, ataupun object lain memiliki tata letaknya masing-masing pada memori. Kita dapat mengakses lokasi memori tersebut dengan menggunakan perintah pointer. Mungkin sekarang kita masih bertanya-tanya seperti "Apa sih gunanya pointer? kan itu hanya lokasi memori, apakah berpengaruh pada program kita?". Nah, kali ini saya akan menjelaskannya secara bertahap
